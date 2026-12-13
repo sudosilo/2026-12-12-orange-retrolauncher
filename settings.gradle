@@ -1,8 +1,8 @@
 pluginManagement {
-    repositories { google(); mavenCentral(); gradlePluginPortal() }
+    repositories { google(); mavenCentral(); maven { url 'https://repo1.maven.org/maven2' }; gradlePluginPortal() }
 }
 dependencyResolutionManagement {
-    repositories { google(); mavenCentral() }
+    repositories { google(); mavenCentral(); maven { url 'https://repo1.maven.org/maven2' } }
 }
 rootProject.name = "retrolauncher"
 include ':app'
